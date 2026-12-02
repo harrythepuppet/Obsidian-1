@@ -12,6 +12,7 @@
 4. Particle Weather
 5. AQUA FX
 6. SPECTRA FX (turn off luma light)
+7. Better Cloud Shadows
 
 ### Dimensions : Overworld (/10)
 
