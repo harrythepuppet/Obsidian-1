@@ -18,6 +18,9 @@
 ### QOL (1/10)
 1. Mouse Tweaks
 
+### GUI (/5)
+
+
 ### Dimensions : Overworld (/10)
 
 ### Dimensions : Nether (/5)
@@ -25,6 +28,7 @@
 ### Dimensions : End (/5)
 
 ### Mechanics : Survival (/5)
+1. Map Atlasses
 
 ### Mechanics : Transportation (/5)
 
@@ -38,9 +42,11 @@
 
 ### Mechanics : Enchanting (/5)
 
+
 ### Vanila changes (/10)
 
 
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
+3. Moonlight Lib
