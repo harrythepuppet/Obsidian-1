@@ -5,6 +5,7 @@
 ### Graphics & Sound (2/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
+3. Shine
 
 ### Dimensions : Overworld (/10)
 
