@@ -2,11 +2,12 @@
 1. Sinytra Connector
 2. Sodium
 3. FerriteCore
-### Graphics & Sound (3/10)
+### Graphics & Sound (5/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
 3. Shine
 4. Atmospherics (turned off weather)
+5. Particle Weather
 
 ### Dimensions : Overworld (/10)
 
