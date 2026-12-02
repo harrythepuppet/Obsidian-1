@@ -1,7 +1,6 @@
 ### Tech & Perfomance (/10)
-1. Voxy SeedGen
-2. Roxy
-
+1. Sinytra Connector
+2. Sodium
 ### Graphics & Sound (/10)
 
 ### Dimensions : Overworld (/10)
@@ -27,4 +26,3 @@
 ### Vanila changes (/10)
 ### Libraries ()
 1. Forgified Fabric API
-2. voxy-0.2.16-beta.jar
