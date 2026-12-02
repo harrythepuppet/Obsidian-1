@@ -5,16 +5,15 @@
 4. modernfix
 5. MoreCulling
 6. Entity Culling
-### Graphics & Sound (5/10)
+### Graphics & Sound (8/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
 3. Atmospherics
 4. Particle Weather
 5. AQUA FX
 6. SPECTRA FX (turn off luma light)
-7. Better Cloud Shadows
-8. Particular
-9. DynamicFX
+7. Particular
+8. DynamicFX
 
 ### Dimensions : Overworld (/10)
 
