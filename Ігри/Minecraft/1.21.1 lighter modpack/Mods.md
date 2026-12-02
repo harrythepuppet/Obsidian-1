@@ -8,4 +8,12 @@
 
 ### Dimensions : End (/5)
 
+### Mechanics : Survival (/5)
+
+### Mechanics : Transportation (/5)
+
+### Mechanics : Progression (/5)
+
+
+
 ### Libraries ()
