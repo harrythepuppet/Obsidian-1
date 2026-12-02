@@ -2,6 +2,8 @@
 1. Sinytra Connector
 2. Sodium
 ### Graphics & Sound (/10)
+1. Distant Horizons
+2. Turbo for Distant Horizons
 
 ### Dimensions : Overworld (/10)
 
