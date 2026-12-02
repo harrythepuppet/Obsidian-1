@@ -14,7 +14,7 @@
 6. SPECTRA FX (turn off luma light)
 7. Better Cloud Shadows
 8. Particular
-9. 
+9. DynamicFX
 
 ### Dimensions : Overworld (/10)
 
