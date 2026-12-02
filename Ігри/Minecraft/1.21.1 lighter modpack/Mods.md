@@ -5,6 +5,7 @@
 4. modernfix
 5. MoreCulling
 6. Entity Culling
+7. Distant Horizons Memory Fix
 ### Graphics & Sound (8/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
