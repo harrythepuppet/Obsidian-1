@@ -1,6 +1,6 @@
 ### Tech & Perfomance (6/10)
 1. Sinytra Connector
-2. Sodium
+2. Embeddium
 3. FerriteCore
 4. modernfix
 5. MoreCulling
