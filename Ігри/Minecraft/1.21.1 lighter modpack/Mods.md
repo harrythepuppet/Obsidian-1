@@ -6,7 +6,7 @@
 1. Distant Horizons
 2. Turbo for Distant Horizons
 3. Shine
-4. Atmospherics
+4. Atmospherics (turned off weather)
 
 ### Dimensions : Overworld (/10)
 
