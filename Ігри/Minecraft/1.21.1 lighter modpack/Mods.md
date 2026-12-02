@@ -4,6 +4,8 @@
 
 ### Dimensions : Overworld (/10)
 
-### Dimensions : Nether (/10)
+### Dimensions : Nether (/5)
 
-### Dimensions : End (/10)
+### Dimensions : End (/5)
+
+### Libraries ()
