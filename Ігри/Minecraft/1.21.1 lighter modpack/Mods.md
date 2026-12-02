@@ -15,6 +15,9 @@
 7. Particular
 8. DynamicFX
 
+### QOL (1/10)
+1. Mouse Tweaks
+
 ### Dimensions : Overworld (/10)
 
 ### Dimensions : Nether (/5)
@@ -36,6 +39,8 @@
 ### Mechanics : Enchanting (/5)
 
 ### Vanila changes (/10)
+
+
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
