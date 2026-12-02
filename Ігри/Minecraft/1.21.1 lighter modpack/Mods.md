@@ -1,8 +1,8 @@
-### Tech & Perfomance (/10)
+### Tech & Perfomance (3/10)
 1. Sinytra Connector
 2. Sodium
 3. FerriteCore
-### Graphics & Sound (/10)
+### Graphics & Sound (2/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
 
