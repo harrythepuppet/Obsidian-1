@@ -1,4 +1,4 @@
-### Tech (/10)
+### Tech & Perfomance (/10)
 
 ### Graphics & Sound (/10)
 
@@ -14,6 +14,13 @@
 
 ### Mechanics : Progression (/5)
 
+### Mechanics : Combat (/5)
+
+### Mechanics : Inventory & Logistics (/5)
+
+### Mechanics : Alchemy (/5)
+
+### Mechanics : Enchanting (/5)
 
 
 ### Libraries ()
