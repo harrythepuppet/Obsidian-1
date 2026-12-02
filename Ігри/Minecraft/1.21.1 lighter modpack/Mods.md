@@ -3,6 +3,8 @@
 2. Sodium
 3. FerriteCore
 4. modernfix
+5. MoreCulling
+6. Entity Culling
 ### Graphics & Sound (5/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
@@ -33,3 +35,4 @@
 ### Vanila changes (/10)
 ### Libraries ()
 1. Forgified Fabric API
+2. Cloth config
