@@ -32,8 +32,8 @@ AllTheLeaks
 ### QOL (1/10)
 1. Mouse Tweaks
 
-### GUI (/5)
-
+### GUI (1/5)
+1. Immersive Panoramas
 
 ### Dimensions : Overworld (4/10)
 1. Larion World Generation
