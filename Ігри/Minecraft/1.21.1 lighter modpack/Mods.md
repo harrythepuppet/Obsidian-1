@@ -1,10 +1,12 @@
 ## NOW TESTING:
 
-### Tech (2/10)
+### Tech (6/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Turbo for Distant Horizons
 4. Continuity
+5. fix GPU memory leak
+6. Memory Leak Fix modern port
 
 ### Perfomance (9/10)
 1. Embeddium
