@@ -34,11 +34,12 @@ Underground Worlds + Variants and ventures resourceful lib
 ### QOL (1/10)
 1. Mouse Tweaks
 
-### GUI (3/5)
+### GUI (5/5)
 1. Immersive Panoramas
 2. Apple Skin
 3. Cursor Extended
 4. EaseGUI
+5. Color Accurate Maps
 
 ### Dimensions : Overworld (9/10)
 1. Larion World Generation
