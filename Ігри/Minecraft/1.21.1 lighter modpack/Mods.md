@@ -54,10 +54,12 @@ Underground Worlds + Variants and ventures resourceful lib
 4. Scorching Nether
 5. TONI's Better Bastions
 
-### Dimensions : End (/5)
+### Dimensions : End (3/5)
 1. The Beyond
+2. Bigger Better End Cities
+3. Better Phantoms
 
-### Mechanics : Survival (2/5)
+### Mechanics : Survival (4/5)
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
@@ -70,8 +72,7 @@ Underground Worlds + Variants and ventures resourceful lib
 2. Fragments of the final Gate
 
 ### Mechanics : Combat (2/5)
-1. Better Phantoms
-2. Stormie's Spiders
+1. Stormie's Spiders
 
 ### Mechanics : Inventory & Logistics (1/5)
 1. Echo Gates: Ancient City Fast Travel
