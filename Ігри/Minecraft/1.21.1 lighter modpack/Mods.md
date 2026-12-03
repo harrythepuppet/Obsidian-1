@@ -3,15 +3,17 @@ SuperChunk
 Turbo for DH vs Seed Gen DH
 Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 
-
-### Tech & Perfomance (6/10)
+### Tech (/10)
 1. Sinytra Connector
-2. Embeddium
-3. FerriteCore
-4. modernfix
-5. MoreCulling
-6. Entity Culling
-7. Distant Horizons Memory Fix
+2. Distant Horizons Memory Fix
+
+### Perfomance (6/10)
+1. Embeddium
+2. FerriteCore
+3. modernfix
+4. MoreCulling
+5. Entity Culling
+6. 
 ### Graphics & Sound (8/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
