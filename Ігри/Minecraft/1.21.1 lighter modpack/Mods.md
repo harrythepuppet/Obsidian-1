@@ -5,9 +5,9 @@
 2. Distant Horizons Memory Fix
 3. Turbo for Distant Horizons
 4. Continuity
-5. fix GPU memory leak
-6. Memory Leak Fix modern port
-7. threatengl
+5. fix GPU memory leak-
+6. Memory Leak Fix modern port-
+7. threatengl-
 
 ### Perfomance (9/10)
 1. Embeddium
@@ -27,7 +27,7 @@
 5. SPECTRA FX (turn off luma light)
 6. Particular
 7. DynamicFX
-8. The immersive music mod
+8. The immersive music mod-
 9.  Fancy World Animations FWA-
 10. 
 
