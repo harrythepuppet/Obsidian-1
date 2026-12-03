@@ -13,7 +13,8 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 3. modernfix
 4. MoreCulling
 5. Entity Culling
-6. 
+6. C2ME
+7. 
 ### Graphics & Sound (8/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
