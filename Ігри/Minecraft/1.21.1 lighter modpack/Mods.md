@@ -87,7 +87,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### Mechanics : Inventory & Logistics (1/5)
 1. Echo Gates: Ancient City Fast Travel
 
-### Mechanics :Magic, Alchemy & Enchanting (/5)
+### Mechanics :Magic, Alchemy & Enchanting (3/5)
 1. Alchimiae Magicae
 2. Immersive Enchanting
 3. Enchantment Descriptions
