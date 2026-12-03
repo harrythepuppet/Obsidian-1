@@ -18,7 +18,6 @@
 6. C2ME
 7. NoisiumForked
 8. Scalabe Lux
-9. ImmediativelyFast-
 ### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
@@ -27,8 +26,8 @@
 5. SPECTRA FX (turn off luma light)
 6. Particular
 7. DynamicFX
-8. The immersive music mod-
-9.  Fancy World Animations FWA-
+8. The immersive music mod
+9.  Fancy World Animations FWA
 10. 
 
 ### QOL (1/10)
@@ -40,8 +39,8 @@
 ### Dimensions : Overworld (4/10)
 1. Larion World Generation
 2. Nature's Spirit
-3. Naturalist-
-4. Spawn-
+3. Naturalist
+4. Spawn
 
 ### Dimensions : Nether (/5)
 
@@ -74,4 +73,7 @@
 4. Lithostitched
 5. GeckoLib
 6. Teal
-7. SpawnC2ME Fix
+
+### BANNED ()
+1. SpawnC2ME Fix
+2. Immediately Fast
