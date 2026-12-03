@@ -1,5 +1,4 @@
 ## NOW TESTING:
-Classic Farlands Reborn
 
 ### Tech (4/10)
 1. Sinytra Connector
@@ -7,7 +6,7 @@ Classic Farlands Reborn
 3. Continuity
 4. threatengl
 
-### Perfomance (8/10)
+### Perfomance (9/10)
 1. Embeddium
 2. FerriteCore
 3. modernfix
@@ -35,7 +34,7 @@ Classic Farlands Reborn
 ### GUI (1/5)
 1. Immersive Panoramas
 
-### Dimensions : Overworld (4/10)
+### Dimensions : Overworld (6/10)
 1. Larion World Generation
 2. Nature's Spirit
 3. Naturalist
