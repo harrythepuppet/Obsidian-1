@@ -48,13 +48,15 @@ Underground Worlds + Variants and ventures resourceful lib
 9. It takes a pillage Continuation
 
 ### Dimensions : Nether (/5)
-1. Atmospheric Nether
+1. Nightosphere
+2. nether depths upgrade
 
 ### Dimensions : End (/5)
 
 ### Mechanics : Survival (2/5)
 1. Map Atlasses
 2. HT's tree chop
+3. Farmers Delight
 
 ### Mechanics : Transportation (/5)
 
@@ -75,6 +77,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 
 ### Vanila changes (/10)
+1. SGI Foundations
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
