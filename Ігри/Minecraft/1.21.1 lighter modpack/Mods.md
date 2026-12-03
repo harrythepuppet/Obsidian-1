@@ -97,9 +97,10 @@ Underground Worlds + Variants and ventures resourceful lib
 2. Immersive Enchanting
 3. Enchantment Descriptions
 
-### Vanilla changes (/10)
+### Vanilla changes (3/10)
 1. SGI Foundations
 2. Sparse Structures
+3. Wan's Ancient Beasts
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
