@@ -57,7 +57,8 @@ The World Beneath + Terra Blender API
 
 ### Mechanics : Combat (/5)
 
-### Mechanics : Inventory & Logistics (/5)
+### Mechanics : Inventory & Logistics (1/5)
+1. Echo Gates: Ancient City Fast Travel
 
 ### Mechanics : Alchemy (/5)
 
