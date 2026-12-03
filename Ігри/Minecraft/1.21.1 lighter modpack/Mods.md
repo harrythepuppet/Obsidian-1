@@ -47,7 +47,7 @@ Underground Worlds + Variants and ventures resourceful lib
 8. Variants & Ventures
 9. It takes a pillage Continuation
 
-### Dimensions : Nether (5/5)
+### Dimensions : Nether (5/5) +
 1. Nightosphere
 2. nether depths upgrade
 3. Nether Descent
@@ -59,16 +59,17 @@ Underground Worlds + Variants and ventures resourceful lib
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### Mechanics : Survival (5/5)
+### Mechanics : Survival (5/5) +
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Building & Crafting (5/5)
+### Mechanics : Building & Crafting (2/5)
 1. Emi's Kiln
-### Mechanics : Transportation (5/5)
+2. Offgrid
+### Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
 3. Modern Minecarts
