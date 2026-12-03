@@ -91,7 +91,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### Mechanics : Enchanting (/5)
 
 
-### Vanila changes (/10)
+### Vanilla changes (/10)
 1. SGI Foundations
 2. Sparse Structures
 
