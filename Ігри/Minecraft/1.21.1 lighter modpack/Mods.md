@@ -59,11 +59,12 @@ Underground Worlds + Variants and ventures resourceful lib
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### Mechanics : Survival (4/5)
+### Mechanics : Survival (5/5)
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
 4. SoL:Classic Edition
+5. Ecliptic seasons
 
 ### Mechanics : Transportation (/5)
 
@@ -95,6 +96,7 @@ Underground Worlds + Variants and ventures resourceful lib
 5. GeckoLib
 6. Teal
 7. Oh the trees youll grow (Nether Descent)
+8. Ecliptic seasons - Natures Spirit
 
 ### BANNED ()
 1. SpawnC2ME Fix
