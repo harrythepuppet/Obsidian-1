@@ -4,6 +4,7 @@
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Turbo for Distant Horizons
+4. Continuity
 
 ### Perfomance (9/10)
 1. Embeddium
@@ -25,6 +26,7 @@
 7. DynamicFX
 8. The immersive music mod
 9.  Fancy World Animations FWA
+10. 
 
 ### QOL (1/10)
 1. Mouse Tweaks
