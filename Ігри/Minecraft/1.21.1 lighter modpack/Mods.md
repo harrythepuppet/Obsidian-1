@@ -1,3 +1,9 @@
+## NOW TESTING:
+SuperChunk
+Turbo for DH vs Seed Gen DH
+Larion WorldGen
+
+
 ### Tech & Perfomance (6/10)
 1. Sinytra Connector
 2. Embeddium
