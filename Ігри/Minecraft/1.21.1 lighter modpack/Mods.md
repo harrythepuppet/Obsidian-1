@@ -48,6 +48,7 @@ Underground Worlds + Variants and ventures resourceful lib
 9. It takes a pillage Continuation
 
 ### Dimensions : Nether (/5)
+1. Atmospheric Nether
 
 ### Dimensions : End (/5)
 
