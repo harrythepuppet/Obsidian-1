@@ -50,6 +50,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### Dimensions : Nether (/5)
 1. Nightosphere
 2. nether depths upgrade
+3. Nether Descent
 
 ### Dimensions : End (/5)
 
@@ -88,6 +89,7 @@ Underground Worlds + Variants and ventures resourceful lib
 4. Lithostitched
 5. GeckoLib
 6. Teal
+7. Oh the trees youll grow (Nether Descent)
 
 ### BANNED ()
 1. SpawnC2ME Fix
