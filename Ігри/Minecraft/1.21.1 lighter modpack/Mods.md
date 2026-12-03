@@ -87,6 +87,7 @@ Underground Worlds + Variants and ventures resourceful lib
 1. Echo Gates: Ancient City Fast Travel
 
 ### Mechanics : Alchemy (/5)
+1. Alchimiae Magicae
 
 ### Mechanics : Enchanting (/5)
 
@@ -105,6 +106,8 @@ Underground Worlds + Variants and ventures resourceful lib
 6. Teal
 7. Oh the trees youll grow (Nether Descent)
 8. Ecliptic seasons - Natures Spirit
+9. Kotlin for Forge
+10. Unfocused
 
 ### BANNED ()
 1. SpawnC2ME Fix
