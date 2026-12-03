@@ -1,6 +1,5 @@
 ## NOW TESTING:
 SuperChunk
-Turbo for DH vs Seed Gen DH
 Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 
 ### Tech (/10)
@@ -14,7 +13,8 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 4. MoreCulling
 5. Entity Culling
 6. C2ME
-7. 
+7. NoisiumForked
+8. Scalabe Lux
 ### Graphics & Sound (8/10)
 1. Distant Horizons
 2. Turbo for Distant Horizons
