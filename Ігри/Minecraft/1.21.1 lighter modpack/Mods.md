@@ -2,6 +2,8 @@
 Immersive Hotbar
 Sound Physics Remastered
 Simple Sorter
+DamagePhysics
+Easy Name Tags
 
 ### Tech (4/10)
 1. Sinytra Connector
