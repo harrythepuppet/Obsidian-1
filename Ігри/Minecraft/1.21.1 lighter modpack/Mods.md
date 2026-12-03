@@ -66,11 +66,12 @@ Underground Worlds + Variants and ventures resourceful lib
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Transportation (/5)
+### Mechanics : Transportation (5/5)
 1. Ice Boat Nerf
 2. Aileron
 3. Modern Minecarts
 4. Horseman
+5. Horse Stonks
 ### Mechanics : Progression (1/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
