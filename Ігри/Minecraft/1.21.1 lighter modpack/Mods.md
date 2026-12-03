@@ -19,7 +19,7 @@
 7. NoisiumForked
 8. Scalabe Lux
 9. ImmediativelyFast
-### Graphics & Sound (10/10)+
+### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
 3. Particle Weather
