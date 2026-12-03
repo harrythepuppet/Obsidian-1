@@ -13,11 +13,10 @@
 1. Embeddium
 2. FerriteCore
 3. modernfix
-4. MoreCulling
-5. Entity Culling
-6. C2ME
-7. NoisiumForked
-8. Scalabe Lux
+4. C2ME
+5. NoisiumForked
+6. Scalabe Lux
+7. TurboFPS (HUD: False)
 ### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
