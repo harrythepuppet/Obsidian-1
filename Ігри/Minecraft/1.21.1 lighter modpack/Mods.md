@@ -59,7 +59,9 @@ Underground Worlds + Variants and ventures resourceful lib
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 
-### Mechanics : Combat (/5)
+### Mechanics : Combat (1/5)
+1. Better Phantoms
+2. Stormie's Spiders
 
 ### Mechanics : Inventory & Logistics (1/5)
 1. Echo Gates: Ancient City Fast Travel
