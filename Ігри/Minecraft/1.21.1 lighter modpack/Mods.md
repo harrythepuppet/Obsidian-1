@@ -57,6 +57,7 @@ Underground Worlds + Variants and ventures resourceful lib
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
+4. SoL:Classic Edition
 
 ### Mechanics : Transportation (/5)
 
