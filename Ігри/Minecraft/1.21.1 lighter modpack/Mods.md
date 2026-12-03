@@ -1,6 +1,7 @@
 ## NOW TESTING:
 Immersive Hotbar
 Sound Physics Remastered
+Simple Sorter
 
 ### Tech (4/10)
 1. Sinytra Connector
