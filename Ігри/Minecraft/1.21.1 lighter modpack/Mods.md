@@ -68,7 +68,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 ### Mechanics : Building & Crafting (2/5)
 1. Emi's Kiln
-2. Offgrid
+2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 ### Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
