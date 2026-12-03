@@ -1,6 +1,6 @@
 ## NOW TESTING:
-The World Beneath + Terra Blender API
-Underground Worlds + Variants and ventures resourceful lib
+Immersive Hotbar
+Sound Physics Remastered
 
 ### Tech (4/10)
 1. Sinytra Connector
