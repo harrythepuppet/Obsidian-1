@@ -89,6 +89,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 ### Mechanics :Magic, Alchemy & Enchanting (/5)
 1. Alchimiae Magicae
+2. Immersive Enchanting
 
 ### Vanilla changes (/10)
 1. SGI Foundations
@@ -106,6 +107,7 @@ Underground Worlds + Variants and ventures resourceful lib
 8. Ecliptic seasons - Natures Spirit
 9. Kotlin for Forge
 10. Unfocused
+11. AlfinoLib
 
 ### BANNED ()
 1. SpawnC2ME Fix
