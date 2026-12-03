@@ -59,7 +59,7 @@ Underground Worlds + Variants and ventures resourceful lib
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 
-### Mechanics : Combat (1/5)
+### Mechanics : Combat (2/5)
 1. Better Phantoms
 2. Stormie's Spiders
 
