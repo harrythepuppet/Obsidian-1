@@ -24,6 +24,8 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 6. SPECTRA FX (turn off luma light)
 7. Particular
 8. DynamicFX
+9. The immersive music mod
+10. 
 
 ### QOL (1/10)
 1. Mouse Tweaks
