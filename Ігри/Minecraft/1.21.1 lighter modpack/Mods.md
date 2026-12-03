@@ -34,7 +34,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### QOL (1/10)
 1. Mouse Tweaks
 
-### GUI (5/5)
+### GUI (4/5)
 1. Immersive Panoramas
 2. Apple Skin
 3. Cursor Extended
@@ -59,7 +59,7 @@ Underground Worlds + Variants and ventures resourceful lib
 4. Scorching Nether
 5. TONI's Better Bastions
 
-### Dimensions : End (3/5)
+### Dimensions : End (3/5) +
 1. The Beyond
 2. Bigger Better End Cities
 3. Better Phantoms
@@ -74,6 +74,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### Mechanics : Building, Crafting, Mechanisms (2/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
+3. AxiomTool
 ### Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
@@ -118,6 +119,7 @@ Underground Worlds + Variants and ventures resourceful lib
 12. Bookshelf
 13. Prickle - Enchantment Descriptions
 14. Puzzles Lib
+15. Axiom Utilities
 
 ### BANNED ()
 1. SpawnC2ME Fix
