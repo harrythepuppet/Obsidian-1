@@ -16,6 +16,7 @@ AllTheLeaks
 6. Scalabe Lux
 7. TurboFPS (HUD: False)
 8. Turbo for Distant Horizons
+9. Vertigo
 ### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
