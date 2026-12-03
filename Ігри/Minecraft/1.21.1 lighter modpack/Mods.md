@@ -47,10 +47,12 @@ Underground Worlds + Variants and ventures resourceful lib
 8. Variants & Ventures
 9. It takes a pillage Continuation
 
-### Dimensions : Nether (/5)
+### Dimensions : Nether (5/5)
 1. Nightosphere
 2. nether depths upgrade
 3. Nether Descent
+4. Scorching Nether
+5. TONI's Better Bastions
 
 ### Dimensions : End (/5)
 
