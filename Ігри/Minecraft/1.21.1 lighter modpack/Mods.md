@@ -38,6 +38,7 @@ Underground Worlds + Variants and ventures resourceful lib
 1. Immersive Panoramas
 2. Apple Skin
 3. Cursor Extended
+4. EaseGUI
 
 ### Dimensions : Overworld (9/10)
 1. Larion World Generation
