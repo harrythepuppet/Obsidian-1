@@ -1,7 +1,7 @@
 ## NOW TESTING:
 SuperChunk
 Turbo for DH vs Seed Gen DH
-Larion WorldGen
+Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 
 
 ### Tech & Perfomance (6/10)
@@ -57,3 +57,4 @@ Larion WorldGen
 1. Forgified Fabric API
 2. Cloth config
 3. Moonlight Lib
+4. Lithostitched
