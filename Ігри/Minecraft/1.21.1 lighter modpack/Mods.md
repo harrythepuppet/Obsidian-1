@@ -7,6 +7,7 @@ Underground Worlds + Variants and ventures resourceful lib
 2. Distant Horizons Memory Fix
 3. Continuity
 4. threatengl
+5. crafttweaker
 
 ### Perfomance (9/10)
 1. Embeddium
