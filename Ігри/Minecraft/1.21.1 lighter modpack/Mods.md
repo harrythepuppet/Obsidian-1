@@ -34,9 +34,11 @@
 ### GUI (/5)
 
 
-### Dimensions : Overworld (2/10)
+### Dimensions : Overworld (4/10)
 1. Larion World Generation
 2. Nature's Spirit
+3. Naturalist
+4. Spawn
 
 ### Dimensions : Nether (/5)
 
@@ -67,3 +69,6 @@
 2. Cloth config
 3. Moonlight Lib
 4. Lithostitched
+5. GeckoLib
+6. Teal
+7. SpawnC2ME Fix
