@@ -67,6 +67,7 @@ Underground Worlds + Variants and ventures resourceful lib
 5. Ecliptic seasons
 
 ### Mechanics : Building & Crafting (5/5)
+1. Emi's Kiln
 ### Mechanics : Transportation (5/5)
 1. Ice Boat Nerf
 2. Aileron
