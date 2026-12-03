@@ -1,12 +1,10 @@
 ## NOW TESTING:
-SuperChunk
-Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 
-### Tech (/10)
+### Tech (2/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 
-### Perfomance (6/10)
+### Perfomance (9/10)
 1. Embeddium
 2. FerriteCore
 3. modernfix
@@ -15,7 +13,8 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 6. C2ME
 7. NoisiumForked
 8. Scalabe Lux
-### Graphics & Sound (8/10)
+9. ImmediativelyFast
+### Graphics & Sound (10/10)+
 1. Distant Horizons
 2. Turbo for Distant Horizons
 3. Atmospherics
@@ -25,7 +24,7 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 7. Particular
 8. DynamicFX
 9. The immersive music mod
-10. 
+10.  Fancy World Animations FWA
 
 ### QOL (1/10)
 1. Mouse Tweaks
@@ -33,18 +32,21 @@ Larion WorldGen + Nature's Spirit + Dungeons and Taverns
 ### GUI (/5)
 
 
-### Dimensions : Overworld (/10)
+### Dimensions : Overworld (2/10)
+1. Larion World Generation
+2. Nature's Spirit
 
 ### Dimensions : Nether (/5)
 
 ### Dimensions : End (/5)
 
-### Mechanics : Survival (/5)
+### Mechanics : Survival (1/5)
 1. Map Atlasses
 
 ### Mechanics : Transportation (/5)
 
-### Mechanics : Progression (/5)
+### Mechanics : Progression (1/5)
+1. Dungeons and Taverns
 
 ### Mechanics : Combat (/5)
 
