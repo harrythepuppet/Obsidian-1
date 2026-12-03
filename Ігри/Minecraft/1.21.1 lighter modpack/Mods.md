@@ -67,7 +67,7 @@ Underground Worlds + Variants and ventures resourceful lib
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Building & Crafting (2/5)
+### Mechanics : Building, Crafting, Mechanisms (2/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 ### Mechanics : Transportation (5/5) +
@@ -87,11 +87,8 @@ Underground Worlds + Variants and ventures resourceful lib
 ### Mechanics : Inventory & Logistics (1/5)
 1. Echo Gates: Ancient City Fast Travel
 
-### Mechanics : Alchemy (/5)
+### Mechanics :Magic, Alchemy & Enchanting (/5)
 1. Alchimiae Magicae
-
-### Mechanics : Enchanting (/5)
-
 
 ### Vanilla changes (/10)
 1. SGI Foundations
