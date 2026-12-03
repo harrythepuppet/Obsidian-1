@@ -43,6 +43,8 @@ Underground Worlds + Variants and ventures resourceful lib
 4. Spawn
 5. Geophilic
 6. Spelunkery
+7. Underground Worlds
+8. Variants & Ventures
 
 ### Dimensions : Nether (/5)
 
@@ -55,6 +57,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 ### Mechanics : Progression (1/5)
 1. Dungeons and Taverns
+2. Fragments of the final Gate
 
 ### Mechanics : Combat (/5)
 
