@@ -36,7 +36,7 @@ Underground Worlds + Variants and ventures resourceful lib
 ### GUI (1/5)
 1. Immersive Panoramas
 
-### Dimensions : Overworld (8/10)
+### Dimensions : Overworld (9/10)
 1. Larion World Generation
 2. Nature's Spirit
 3. Naturalist
@@ -45,6 +45,7 @@ Underground Worlds + Variants and ventures resourceful lib
 6. Spelunkery
 7. Underground Worlds
 8. Variants & Ventures
+9. It takes a pillage Continuation
 
 ### Dimensions : Nether (/5)
 
