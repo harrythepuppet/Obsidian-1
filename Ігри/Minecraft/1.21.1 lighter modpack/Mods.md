@@ -74,6 +74,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 ### Mechanics : Combat (2/5)
 1. Stormie's Spiders
+2. FIght Club
 
 ### Mechanics : Inventory & Logistics (1/5)
 1. Echo Gates: Ancient City Fast Travel
