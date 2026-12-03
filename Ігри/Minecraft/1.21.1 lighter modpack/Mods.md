@@ -67,7 +67,7 @@ Underground Worlds + Variants and ventures resourceful lib
 5. Ecliptic seasons
 
 ### Mechanics : Transportation (/5)
-
+1. Ice Boat Nerf
 ### Mechanics : Progression (1/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
