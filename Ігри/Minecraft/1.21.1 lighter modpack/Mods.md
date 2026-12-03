@@ -1,15 +1,13 @@
 ## NOW TESTING:
+AllTheLeaks
 
-### Tech (6/10)
+### Tech (4/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
-3. Turbo for Distant Horizons
-4. Continuity
-5. fix GPU memory leak-
-6. Memory Leak Fix modern port-
-7. threatengl
+3. Continuity
+4. threatengl
 
-### Perfomance (9/10)
+### Perfomance (8/10)
 1. Embeddium
 2. FerriteCore
 3. modernfix
@@ -17,7 +15,7 @@
 5. NoisiumForked
 6. Scalabe Lux
 7. TurboFPS (HUD: False)
-8. AllTheLeaks
+8. Turbo for Distant Horizons
 ### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
