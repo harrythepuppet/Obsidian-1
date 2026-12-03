@@ -40,6 +40,8 @@ AllTheLeaks
 2. Nature's Spirit
 3. Naturalist
 4. Spawn
+5. Geophilic
+6. Spelunkery
 
 ### Dimensions : Nether (/5)
 
