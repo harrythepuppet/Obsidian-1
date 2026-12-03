@@ -17,6 +17,7 @@
 5. NoisiumForked
 6. Scalabe Lux
 7. TurboFPS (HUD: False)
+8. AllTheLeaks
 ### Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
