@@ -84,6 +84,7 @@ Underground Worlds + Variants and ventures resourceful lib
 
 ### Vanila changes (/10)
 1. SGI Foundations
+2. Sparse Structures
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
