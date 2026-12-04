@@ -48,8 +48,9 @@ Singleplayer Jitter Fix
 9.  Fancy World Animations FWA
 10. 
 
-### QOL (1/10)
+### QOL (2/10)
 1. Mouse Tweaks
+2. Just Enough Book
 
 ### GUI (4/5)
 1. Immersive Panoramas
