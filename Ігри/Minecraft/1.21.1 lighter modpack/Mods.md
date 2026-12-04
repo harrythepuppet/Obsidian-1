@@ -27,6 +27,7 @@ Fletching Expanded vs   Fletching Overhauled
 4. threatengl
 5. crafttweaker (WIIL BE DELETED)
 6. JEI (WILL BE DELETED)
+7. Paxi
 
 ### Perfomance (9/10)
 1. Embeddium
@@ -141,6 +142,7 @@ Fletching Expanded vs   Fletching Overhauled
 13. Prickle - Enchantment Descriptions
 14. Puzzles Lib
 15. Mezz Config - JEI
+16. YUNGs LIB
 
 ### BANNED ()
 1. SpawnC2ME Fix
