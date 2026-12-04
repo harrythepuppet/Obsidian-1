@@ -144,7 +144,7 @@ Fletching Expanded vs   Fletching Overhauled
 14. Puzzles Lib
 15. Mezz Config - JEI
 16. YUNGs LIB
-17. 
+17. fletching-datapack - Fletching Expanded написано Claude
 
 ### BANNED ()
 1. SpawnC2ME Fix
