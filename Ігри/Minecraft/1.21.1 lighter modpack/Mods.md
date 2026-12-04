@@ -15,6 +15,9 @@ Scholar
 Simple Quiver ?
 Simple Voice Chat
 
+  
+Singleplayer Jitter Fix
+
 ### Tech (4/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
