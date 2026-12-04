@@ -17,8 +17,6 @@ Simple Voice Chat
 
   
 Singleplayer Jitter Fix
-  
-Fletching Expanded vs   Fletching Overhauled
 
 ### Tech (6/10)
 1. Sinytra Connector
@@ -120,11 +118,12 @@ Fletching Expanded vs   Fletching Overhauled
 2. Immersive Enchanting
 3. Enchantment Descriptions
 
-### Vanilla changes (3/10)
+### Vanilla changes (5/10)
 1. SGI Foundations
 2. Sparse Structures
 3. Wan's Ancient Beasts
 4. Fletching Expanded
+5. trialrework-1.3.0.jar - написано Claude
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
