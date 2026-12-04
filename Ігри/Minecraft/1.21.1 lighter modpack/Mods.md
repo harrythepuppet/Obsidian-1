@@ -103,6 +103,7 @@ Singleplayer Jitter Fix
 ### Mechanics : Progression (2/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
+3. YUNGs Better (Dungeons, Desert temples)
 
 ### Mechanics : Combat (2/5)
 1. Stormie's Spiders
