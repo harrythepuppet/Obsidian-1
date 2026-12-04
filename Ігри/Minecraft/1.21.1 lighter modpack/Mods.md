@@ -25,8 +25,8 @@ Fletching Expanded vs   Fletching Overhauled
 2. Distant Horizons Memory Fix
 3. Continuity
 4. threatengl
-5. crafttweaker
-6. JEI
+5. crafttweaker (WIIL BE DELETED)
+6. JEI (WILL BE DELETED)
 
 ### Perfomance (9/10)
 1. Embeddium
