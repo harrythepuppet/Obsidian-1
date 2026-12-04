@@ -124,6 +124,7 @@ Fletching Expanded vs   Fletching Overhauled
 1. SGI Foundations
 2. Sparse Structures
 3. Wan's Ancient Beasts
+4. Fletching Expanded
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
@@ -143,6 +144,7 @@ Fletching Expanded vs   Fletching Overhauled
 14. Puzzles Lib
 15. Mezz Config - JEI
 16. YUNGs LIB
+17. 
 
 ### BANNED ()
 1. SpawnC2ME Fix
