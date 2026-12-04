@@ -18,12 +18,13 @@ Simple Voice Chat
   
 Singleplayer Jitter Fix
 
-### Tech (4/10)
+### Tech (6/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
 4. threatengl
 5. crafttweaker
+6. JEI
 
 ### Perfomance (9/10)
 1. Embeddium
@@ -136,6 +137,7 @@ Singleplayer Jitter Fix
 12. Bookshelf
 13. Prickle - Enchantment Descriptions
 14. Puzzles Lib
+15. Mezz Config - JEI
 
 ### BANNED ()
 1. SpawnC2ME Fix
