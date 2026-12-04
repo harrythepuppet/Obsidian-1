@@ -84,7 +84,7 @@ Simple Voice Chat
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Building, Crafting, Mechanisms (2/5)
+### Mechanics : Building, Crafting, Mechanisms (3/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
