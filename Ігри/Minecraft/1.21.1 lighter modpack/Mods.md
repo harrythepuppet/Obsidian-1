@@ -132,8 +132,8 @@ Simple Voice Chat
 12. Bookshelf
 13. Prickle - Enchantment Descriptions
 14. Puzzles Lib
-15. Axiom Utilities
 
 ### BANNED ()
 1. SpawnC2ME Fix
 2. Immediately Fast
+3. Axiom Utilities
