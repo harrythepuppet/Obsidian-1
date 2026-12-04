@@ -108,6 +108,7 @@ Singleplayer Jitter Fix
 ### Mechanics : Inventory & Logistics (2/5)
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
+3. Named Ender Chests
 
 ### Mechanics :Magic, Alchemy & Enchanting (3/5)
 1. Alchimiae Magicae
