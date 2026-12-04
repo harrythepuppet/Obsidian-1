@@ -105,7 +105,7 @@ Singleplayer Jitter Fix
 1. Stormie's Spiders
 2. FIght Club
 
-### Mechanics : Inventory & Logistics (2/5)
+### Mechanics : Inventory & Logistics (3/5)
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
 3. Named Ender Chests
