@@ -4,6 +4,16 @@ Sound Physics Remastered
 Simple Sorter
 DamagePhysics
 Easy Name Tags
+Named Ender Chests
+One warden for each ancient city
+Paving the way
+Portal Switch
+Reliable Backpacks
+RPG: Better Elderguardian Lite ?
+Sawmill
+Scholar
+Simple Quiver ?
+Simple Voice Chat
 
 ### Tech (4/10)
 1. Sinytra Connector
