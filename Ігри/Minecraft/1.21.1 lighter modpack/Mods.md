@@ -113,7 +113,7 @@ Heard Panic - in addon
 2. Aileron
 3. Modern Minecarts
 4. Horseman
-5. 
+5. Toffy's Hooks
 ### 11) Mechanics : Progression (4/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
