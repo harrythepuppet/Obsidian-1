@@ -12,7 +12,8 @@ Scholar
 Simple Voice Chat
 
   
-Singleplayer Jitter Fix
+Singleplayer Jitter Fix TESTING
+Dimensional Tears
 
 ### Tech (6/10)
 1. Sinytra Connector
