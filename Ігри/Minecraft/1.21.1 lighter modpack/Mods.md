@@ -2,18 +2,15 @@
 Immersive Hotbar
 Sound Physics Remastered
 Simple Sorter
-Easy Name Tags
 Paving the way
-Portal Switch
 Reliable Backpacks
 RPG: Better Elderguardian Lite ?
 Sawmill
 Scholar
 Simple Voice Chat
-
   
 Singleplayer Jitter Fix TESTING
-Dimensional Tears
+Dimensional Tears MAYBEEEE
 
 ### Tech (6/10)
 1. Sinytra Connector
@@ -46,10 +43,11 @@ Dimensional Tears
 9.  Fancy World Animations FWA
 10. 
 
-### QOL (2/10)
+### QOL (4/10)
 1. Mouse Tweaks
 2. Just Enough Book
 3. Damage Numbers
+4. Easy Name Tags
 
 ### GUI (4/5)
 1. Immersive Panoramas
@@ -108,7 +106,7 @@ Dimensional Tears
 1. Stormie's Spiders
 2. FIght Club
 
-### Mechanics : Inventory & Logistics (3/5)
+### Mechanics : Inventory & Logistics (4/5)
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
 3. Named Ender Chests
