@@ -25,6 +25,7 @@ Heard Panic - in addon
 6. JEI (WILL BE DELETED)
 7. Paxi
 8. EMF, ETF, ESF
+9. just enough structures (JES) (WIIL BE DELETED)
 
 ### 1) Perfomance (9/10)
 1. Embeddium
