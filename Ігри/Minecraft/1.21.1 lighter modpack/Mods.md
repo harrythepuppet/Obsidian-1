@@ -13,7 +13,7 @@ Joy of Painting Neo - in addon
 scholar illustrations - in addon
 Heard Panic - in addon
 
-#### 16 categories, 8(16/2) are Major:
+#### 16 categories, 7/8(16/2) are Major:
 	1, 2, 3, 5, 8, 9, 15
 
 ### 0) Tech (11/10+3)!!!!
@@ -30,7 +30,6 @@ Heard Panic - in addon
 11. Sparse Structures
 12. KubeJS
 13. Reliable Advancements, Recipes, Remover, Replacer
-14. Biome Replacer
 
 ### 1) Perfomance (9/10)
 1. Embeddium
@@ -114,7 +113,7 @@ Heard Panic - in addon
 2. Aileron
 3. Modern Minecarts
 4. Horseman
-5. Horse Stonks
+5. 
 ### 11) Mechanics : Progression (4/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
@@ -139,18 +138,22 @@ Heard Panic - in addon
 3. Enchantment Descriptions
 4. EnchantmentGroups-1.4.0-1.21.1-neoforge - Claude зробив порт
 
-### 15) Vanilla changes (6/10)
+### 15) Vanilla changes (7/10)
 1. Wan's Ancient Beasts
 2. Fletching Expanded
 3. trialrework-1.3.1.jar - написано Claude
 4. More Banner Features
 5. dungeonguard-1.1.0.jar - написано Claude
-6. Copper Age Backport
+6. Horse Stonks
+7. Copper Age Backport
 
 ### 16) Player Customization & Multiplayer (/5)
 
 ### Free Category (1/5)
 1. Language Reload
+2. Biome Replacer - from Tech Category
+3. 
+
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
