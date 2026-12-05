@@ -144,7 +144,6 @@ Dimensional Tears MAYBEEEE
 15. Mezz Config - JEI
 16. YUNGs LIB
 17. fletching-datapack - Fletching Expanded написано Claude
-18. OG Core - Sort OG
 
 ### BANNED ()
 1. SpawnC2ME Fix
