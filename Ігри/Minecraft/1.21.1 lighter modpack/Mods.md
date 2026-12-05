@@ -11,6 +11,7 @@ Dimensional Tears MAYBEEEE
 
 Joy of Painting Neo - in addon
 scholar illustrations - in addon
+Heard Panic - in addon
 
 #### 16 categories, 8(16/2) are Major:
 	1, 2, 3, 5, 15
