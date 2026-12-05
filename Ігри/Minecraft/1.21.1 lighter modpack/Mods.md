@@ -114,10 +114,11 @@ Dimensional Tears MAYBEEEE
 4. One To One Nether Travel
 5. Reliable Backpacks
 
-### Mechanics :Magic, Alchemy & Enchanting (3/5)
+### Mechanics :Magic, Alchemy & Enchanting (4/5)
 1. Alchimiae Magicae
 2. Immersive Enchanting
 3. Enchantment Descriptions
+4. EnchantmentGroups-1.4.0-1.21.1-neoforge - Claude зробив порт
 
 ### Vanilla changes (5/10)
 1. SGI Foundations
