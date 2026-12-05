@@ -47,7 +47,7 @@ Dimensional Tears MAYBEEEE
 2. Just Enough Book
 3. Damage Numbers
 4. Easy Name Tags
-5. Sort OG - Inventory Sorting & Chest Sorter
+5. Bundle Backport-ish
 6. Inventory Tweaks: ReFoxed
 
 ### GUI (4/5)
@@ -107,7 +107,7 @@ Dimensional Tears MAYBEEEE
 1. Stormie's Spiders
 2. FIght Club
 
-### Mechanics : Inventory & Logistics (5/5)
+### Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
 3. Named Ender Chests
