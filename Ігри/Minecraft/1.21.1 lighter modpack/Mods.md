@@ -3,7 +3,7 @@ Immersive Hotbar
 Sound Physics Remastered
 Paving the way
 RPG: Better Elderguardian Lite ?
-Scholar
+
 Simple Voice Chat
   
 Singleplayer Jitter Fix TESTING
