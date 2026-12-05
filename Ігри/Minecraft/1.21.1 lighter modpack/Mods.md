@@ -95,18 +95,19 @@ Heard Panic - in addon
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### 9) Mechanics : Building, Crafting, Mechanisms (4/5)
+### 9) Mechanics : Building, Crafting, Mechanisms (5/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
 4. Sawmill
+5. redstonetracks-1.21.1-neoforge-1.0.0.jar - написано Claude
 ### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
 3. Modern Minecarts
 4. Horseman
 5. Horse Stonks
-### 11) Mechanics : Progression (3/5)
+### 11) Mechanics : Progression (4/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
@@ -141,6 +142,8 @@ Heard Panic - in addon
 8. Copper Age Backport
 
 ### 16) Player Customization & Multiplayer (/5)
+
+### Free Category (/5)
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
