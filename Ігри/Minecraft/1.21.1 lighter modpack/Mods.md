@@ -131,6 +131,7 @@ scholar illustrations - in addon
 4. Fletching Expanded
 5. trialrework-1.3.1.jar - написано Claude
 6. More Banner Features
+7. dungeonguard-1.1.0.jar - написано Claude
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
