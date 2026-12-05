@@ -9,6 +9,9 @@ Simple Voice Chat
 Singleplayer Jitter Fix TESTING
 Dimensional Tears MAYBEEEE
 
+Joy of Painting Neo - in addon
+scholar illustrations - in addon
+
 ### Tech (6/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
@@ -40,7 +43,7 @@ Dimensional Tears MAYBEEEE
 9.  Fancy World Animations FWA
 10. 
 
-### QOL (6/10)
+### QOL (8/10)
 1. Mouse Tweaks
 2. Just Enough Book
 3. Damage Numbers
@@ -48,6 +51,7 @@ Dimensional Tears MAYBEEEE
 5. Bundle Backport-ish
 6. Inventory Tweaks: ReFoxed - invtweaks-1.21.1-1.4.0.jar написано Claude
 7. Inventory Item Groups
+8. Scholar
 
 ### GUI (4/5)
 1. Immersive Panoramas
