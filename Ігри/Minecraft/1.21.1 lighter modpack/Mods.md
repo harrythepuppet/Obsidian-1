@@ -149,7 +149,8 @@ Heard Panic - in addon
 
 ### 16) Player Customization & Multiplayer (/5)
 
-### Free Category (/5)
+### Free Category (1/5)
+1. Language Reload
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
