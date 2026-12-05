@@ -48,6 +48,7 @@ Dimensional Tears MAYBEEEE
 2. Just Enough Book
 3. Damage Numbers
 4. Easy Name Tags
+5.   Sort OG - Inventory Sorting & Chest Sorter
 
 ### GUI (4/5)
 1. Immersive Panoramas
@@ -143,6 +144,7 @@ Dimensional Tears MAYBEEEE
 15. Mezz Config - JEI
 16. YUNGs LIB
 17. fletching-datapack - Fletching Expanded написано Claude
+18. OG Core - Sort OG
 
 ### BANNED ()
 1. SpawnC2ME Fix
