@@ -109,7 +109,7 @@ scholar illustrations - in addon
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
-4.  Not Enough Trials - TESTING WITHOUT mod Reckless Trial Spawners
+4.  Not Enough Trials
 
 ### 12) Mechanics : Combat (3/5)
 1. Stormie's Spiders
@@ -157,8 +157,8 @@ scholar illustrations - in addon
 15. Mezz Config - JEI
 16. YUNGs LIB
 17. fletching-datapack - Fletching Expanded написано Claude
-18. 
-
+18. reckless trial spawners - Not Enough Trials
+19. Not Enough Trials Misc Compat - Not Enough Trials
 ### BANNED ()
 1. SpawnC2ME Fix
 2. Immediately Fast
