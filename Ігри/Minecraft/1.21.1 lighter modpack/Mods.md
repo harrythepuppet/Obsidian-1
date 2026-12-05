@@ -47,6 +47,7 @@ Dimensional Tears MAYBEEEE
 4. Easy Name Tags
 5. Bundle Backport-ish
 6. Inventory Tweaks: ReFoxed - invtweaks-1.21.1-1.4.0.jar написано Claude
+7. Inventory Item Groups
 
 ### GUI (4/5)
 1. Immersive Panoramas
