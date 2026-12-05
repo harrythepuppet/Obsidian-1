@@ -12,7 +12,10 @@ Dimensional Tears MAYBEEEE
 Joy of Painting Neo - in addon
 scholar illustrations - in addon
 
-### Tech (6/10)
+#### 16 categories, 8(16/2) are Major:
+	1, 2, 3, 5, 15
+
+### 0) Tech (6/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
@@ -21,7 +24,7 @@ scholar illustrations - in addon
 6. JEI (WILL BE DELETED)
 7. Paxi
 
-### Perfomance (9/10)
+### 1) Perfomance (9/10)
 1. Embeddium
 2. FerriteCore
 3. modernfix
@@ -31,7 +34,7 @@ scholar illustrations - in addon
 7. TurboFPS (HUD: False)
 8. Turbo for Distant Horizons
 9. Vertigo
-### Graphics & Sound (9/10)
+### 2) Graphics & Sound (9/10)
 1. Distant Horizons
 2. Atmospherics
 3. Particle Weather
@@ -43,7 +46,7 @@ scholar illustrations - in addon
 9.  Fancy World Animations FWA
 10. 
 
-### QOL (8/10)
+### 3) QOL (8/10)
 1. Mouse Tweaks
 2. Just Enough Book
 3. Damage Numbers
@@ -53,14 +56,14 @@ scholar illustrations - in addon
 7. Inventory Item Groups
 8. Scholar
 
-### GUI (4/5)
+### 4) GUI (4/5)
 1. Immersive Panoramas
 2. Apple Skin
 3. Cursor Extended
 4. EaseGUI
 5. 
 
-### Dimensions : Overworld (9/10)
+### 5) Dimensions : Overworld (9/10)
 1. Larion World Generation
 2. Nature's Spirit
 3. Naturalist
@@ -71,60 +74,60 @@ scholar illustrations - in addon
 8. Variants & Ventures
 9. It takes a pillage Continuation
 
-### Dimensions : Nether (5/5) +
+### 6) Dimensions : Nether (5/5) +
 1. Nightosphere
 2. nether depths upgrade
 3. Nether Descent
 4. Scorching Nether
 5. TONI's Better Bastions
 
-### Dimensions : End (3/5) +
+### 7) Dimensions : End (3/5) +
 1. The Beyond
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### Mechanics : Survival (5/5) +
+### 8) Mechanics : Survival (5/5) +
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Building, Crafting, Mechanisms (4/5)
+### 9) Mechanics : Building, Crafting, Mechanisms (4/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
 4. Sawmill
-### Mechanics : Transportation (5/5) +
+### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
 3. Modern Minecarts
 4. Horseman
 5. Horse Stonks
-### Mechanics : Progression (3/5)
+### 11) Mechanics : Progression (3/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
 
-### Mechanics : Combat (3/5)
+### 12) Mechanics : Combat (3/5)
 1. Stormie's Spiders
 2. FIght Club
 3.  One warden for each ancient city
 
-### Mechanics : Inventory & Logistics (5/5) +
+### 13) Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
 3. Named Ender Chests
 4. One To One Nether Travel
 5. Reliable Backpacks
 
-### Mechanics :Magic, Alchemy & Enchanting (4/5)
+### 14) Mechanics :Magic, Alchemy & Enchanting (4/5)
 1. Alchimiae Magicae
 2. Immersive Enchanting
 3. Enchantment Descriptions
 4. EnchantmentGroups-1.4.0-1.21.1-neoforge - Claude зробив порт
 
-### Vanilla changes (6/10)
+### 15) Vanilla changes (6/10)
 1. SGI Foundations
 2. Sparse Structures
 3. Wan's Ancient Beasts
@@ -133,7 +136,7 @@ scholar illustrations - in addon
 6. More Banner Features
 7. dungeonguard-1.1.0.jar - написано Claude
 
-### Player Customization & Multiplayer (/5)
+### 16) Player Customization & Multiplayer (/5)
 ### Libraries ()
 1. Forgified Fabric API
 2. Cloth config
