@@ -3,7 +3,6 @@ Immersive Hotbar
 Sound Physics Remastered
 Simple Sorter
 Paving the way
-Reliable Backpacks
 RPG: Better Elderguardian Lite ?
 Sawmill
 Scholar
@@ -107,11 +106,12 @@ Dimensional Tears MAYBEEEE
 1. Stormie's Spiders
 2. FIght Club
 
-### Mechanics : Inventory & Logistics (4/5)
+### Mechanics : Inventory & Logistics (5/5)
 1. Echo Gates: Ancient City Fast Travel
 2. Nether Chested
 3. Named Ender Chests
 4. One To One Nether Travel
+5. Reliable Backpacks
 
 ### Mechanics :Magic, Alchemy & Enchanting (3/5)
 1. Alchimiae Magicae
