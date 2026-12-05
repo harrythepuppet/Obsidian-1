@@ -12,7 +12,6 @@ Reliable Backpacks
 RPG: Better Elderguardian Lite ?
 Sawmill
 Scholar
-Simple Quiver ?
 Simple Voice Chat
 
   
@@ -145,7 +144,6 @@ Singleplayer Jitter Fix
 15. Mezz Config - JEI
 16. YUNGs LIB
 17. fletching-datapack - Fletching Expanded написано Claude
-18.   C2ME OpenCL Acceleration Module - C2me
 
 ### BANNED ()
 1. SpawnC2ME Fix
