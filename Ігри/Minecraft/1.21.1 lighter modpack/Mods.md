@@ -15,7 +15,7 @@ scholar illustrations - in addon
 #### 16 categories, 8(16/2) are Major:
 	1, 2, 3, 5, 15
 
-### 0) Tech (6/10)
+### 0) Tech (8/10)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
@@ -23,6 +23,7 @@ scholar illustrations - in addon
 5. crafttweaker (WIIL BE DELETED)
 6. JEI (WILL BE DELETED)
 7. Paxi
+8. EMF, ETF, ESF
 
 ### 1) Perfomance (9/10)
 1. Embeddium
