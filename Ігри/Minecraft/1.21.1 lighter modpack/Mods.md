@@ -48,7 +48,7 @@ Dimensional Tears MAYBEEEE
 3. Damage Numbers
 4. Easy Name Tags
 5. Sort OG - Inventory Sorting & Chest Sorter
-6. Braver Bundles
+6. 
 
 ### GUI (4/5)
 1. Immersive Panoramas
