@@ -109,6 +109,7 @@ scholar illustrations - in addon
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
+4.  Not Enough Trials
 
 ### 12) Mechanics : Combat (3/5)
 1. Stormie's Spiders
