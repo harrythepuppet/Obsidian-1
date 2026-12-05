@@ -130,6 +130,7 @@ scholar illustrations - in addon
 3. Wan's Ancient Beasts
 4. Fletching Expanded
 5. trialrework-1.3.1.jar - написано Claude
+6. More Banner Features
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
@@ -150,6 +151,7 @@ scholar illustrations - in addon
 15. Mezz Config - JEI
 16. YUNGs LIB
 17. fletching-datapack - Fletching Expanded написано Claude
+18. 
 
 ### BANNED ()
 1. SpawnC2ME Fix
