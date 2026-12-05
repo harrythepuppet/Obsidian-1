@@ -3,7 +3,6 @@ Immersive Hotbar
 Sound Physics Remastered
 Paving the way
 RPG: Better Elderguardian Lite ?
-Sawmill
 Scholar
 Simple Voice Chat
   
@@ -86,10 +85,11 @@ Dimensional Tears MAYBEEEE
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### Mechanics : Building, Crafting, Mechanisms (3/5)
+### Mechanics : Building, Crafting, Mechanisms (4/5)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
+4. Sawmill
 ### Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
