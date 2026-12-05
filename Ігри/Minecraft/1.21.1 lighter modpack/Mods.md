@@ -124,7 +124,7 @@ scholar illustrations - in addon
 3. Enchantment Descriptions
 4. EnchantmentGroups-1.4.0-1.21.1-neoforge - Claude зробив порт
 
-### Vanilla changes (5/10)
+### Vanilla changes (6/10)
 1. SGI Foundations
 2. Sparse Structures
 3. Wan's Ancient Beasts
