@@ -129,7 +129,7 @@ scholar illustrations - in addon
 2. Sparse Structures
 3. Wan's Ancient Beasts
 4. Fletching Expanded
-5. trialrework-1.3.0.jar - написано Claude
+5. trialrework-1.3.1.jar - написано Claude
 
 ### Player Customization & Multiplayer (/5)
 ### Libraries ()
