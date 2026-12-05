@@ -137,6 +137,7 @@ scholar illustrations - in addon
 5. trialrework-1.3.1.jar - написано Claude
 6. More Banner Features
 7. dungeonguard-1.1.0.jar - написано Claude
+8. Copper Age Backport
 
 ### 16) Player Customization & Multiplayer (/5)
 ### Libraries ()
