@@ -2,10 +2,7 @@
 Immersive Hotbar
 Sound Physics Remastered
 Simple Sorter
-DamagePhysics
 Easy Name Tags
-Named Ender Chests
-One warden for each ancient city
 Paving the way
 Portal Switch
 Reliable Backpacks
@@ -51,6 +48,7 @@ Singleplayer Jitter Fix
 ### QOL (2/10)
 1. Mouse Tweaks
 2. Just Enough Book
+3. Damage Numbers
 
 ### GUI (4/5)
 1. Immersive Panoramas
