@@ -29,6 +29,8 @@ Heard Panic - in addon
 10. SGI Foundations
 11. Sparse Structures
 12. KubeJS
+13. Reliable Advancements, Recipes, Remover, Replacer
+14. Wastifu Returns (Biome Swapper)
 
 ### 1) Perfomance (9/10)
 1. Embeddium
