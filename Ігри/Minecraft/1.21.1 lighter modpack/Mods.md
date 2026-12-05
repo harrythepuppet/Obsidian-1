@@ -1,7 +1,6 @@
 ## NOW TESTING:
 Immersive Hotbar
 Sound Physics Remastered
-Simple Sorter
 Paving the way
 RPG: Better Elderguardian Lite ?
 Sawmill
