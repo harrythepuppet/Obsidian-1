@@ -103,6 +103,7 @@ Singleplayer Jitter Fix
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
+4. One warden for each ancient city
 
 ### Mechanics : Combat (2/5)
 1. Stormie's Spiders
