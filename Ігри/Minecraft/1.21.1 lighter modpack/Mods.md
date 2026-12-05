@@ -14,7 +14,7 @@ scholar illustrations - in addon
 Heard Panic - in addon
 
 #### 16 categories, 8(16/2) are Major:
-	1, 2, 3, 5, 15
+	1, 2, 3, 5, 8, 15
 
 ### 0) Tech (8/10)
 1. Sinytra Connector
@@ -89,7 +89,7 @@ Heard Panic - in addon
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### 8) Mechanics : Survival (5/5) +
+### 8) Mechanics : Survival (5/10) +
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
