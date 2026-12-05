@@ -14,7 +14,7 @@ scholar illustrations - in addon
 Heard Panic - in addon
 
 #### 16 categories, 8(16/2) are Major:
-	1, 2, 3, 5, 8, 15
+	1, 2, 3, 5, 8, 9, 15
 
 ### 0) Tech (8/10)
 1. Sinytra Connector
@@ -96,12 +96,13 @@ Heard Panic - in addon
 4. SoL:Classic Edition
 5. Ecliptic seasons
 
-### 9) Mechanics : Building, Crafting, Mechanisms (5/5)
+### 9) Mechanics : Building, Crafting, Mechanisms (5/10)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
 4. Sawmill
 5. redstonetracks-1.21.1-neoforge-1.0.0.jar - написано Claude
+6. 
 ### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
