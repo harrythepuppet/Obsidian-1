@@ -97,15 +97,15 @@ Dimensional Tears MAYBEEEE
 3. Modern Minecarts
 4. Horseman
 5. Horse Stonks
-### Mechanics : Progression (2/5)
+### Mechanics : Progression (3/5)
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
-4. One warden for each ancient city
 
-### Mechanics : Combat (2/5)
+### Mechanics : Combat (3/5)
 1. Stormie's Spiders
 2. FIght Club
+3.  One warden for each ancient city
 
 ### Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
