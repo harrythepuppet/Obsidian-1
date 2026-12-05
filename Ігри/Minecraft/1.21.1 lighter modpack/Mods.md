@@ -16,7 +16,7 @@ Heard Panic - in addon
 #### 16 categories, 8(16/2) are Major:
 	1, 2, 3, 5, 8, 9, 15
 
-### 0) Tech (8/10)
+### 0) Tech (8/10+3)
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
@@ -26,6 +26,8 @@ Heard Panic - in addon
 7. Paxi
 8. EMF, ETF, ESF
 9. just enough structures (JES) (WIIL BE DELETED)
+10. SGI Foundations
+11. Sparse Structures
 
 ### 1) Perfomance (9/10)
 1. Embeddium
@@ -89,12 +91,13 @@ Heard Panic - in addon
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### 8) Mechanics : Survival (5/10) +
+### 8) Mechanics : Survival (6/10) +
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
 4. SoL:Classic Edition
 5. Ecliptic seasons
+6. - написано Claude [на базі ](https://modrinth.com/mod/tnts-harder-beds)
 
 ### 9) Mechanics : Building, Crafting, Mechanisms (6/10)
 1. Emi's Kiln
@@ -134,14 +137,12 @@ Heard Panic - in addon
 4. EnchantmentGroups-1.4.0-1.21.1-neoforge - Claude зробив порт
 
 ### 15) Vanilla changes (6/10)
-1. SGI Foundations
-2. Sparse Structures
-3. Wan's Ancient Beasts
-4. Fletching Expanded
-5. trialrework-1.3.1.jar - написано Claude
-6. More Banner Features
-7. dungeonguard-1.1.0.jar - написано Claude
-8. Copper Age Backport
+1. Wan's Ancient Beasts
+2. Fletching Expanded
+3. trialrework-1.3.1.jar - написано Claude
+4. More Banner Features
+5. dungeonguard-1.1.0.jar - написано Claude
+6. Copper Age Backport
 
 ### 16) Player Customization & Multiplayer (/5)
 
