@@ -149,10 +149,10 @@ Heard Panic - in addon
 
 ### 16) Player Customization & Multiplayer (/5)
 
-### Free Category (1/5)
-1. Language Reload
-2. Biome Replacer - from Tech Category
-3. 
+### Free Category (3/5)
+1. Language Reload - from "QoL" Category
+2. Biome Replacer - from "Tech" Category
+3. Custom Villager Trades - from "Tech" Category
 
 ### Libraries ()
 1. Forgified Fabric API
