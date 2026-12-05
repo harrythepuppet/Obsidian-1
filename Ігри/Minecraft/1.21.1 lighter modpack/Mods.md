@@ -42,13 +42,13 @@ Dimensional Tears MAYBEEEE
 9.  Fancy World Animations FWA
 10. 
 
-### QOL (4/10)
+### QOL (6/10)
 1. Mouse Tweaks
 2. Just Enough Book
 3. Damage Numbers
 4. Easy Name Tags
 5. Sort OG - Inventory Sorting & Chest Sorter
-6. 
+6. Inventory Tweaks: ReFoxed
 
 ### GUI (4/5)
 1. Immersive Panoramas
