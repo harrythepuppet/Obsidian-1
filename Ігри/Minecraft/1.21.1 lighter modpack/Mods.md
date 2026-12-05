@@ -28,6 +28,7 @@ Heard Panic - in addon
 9. just enough structures (JES) (WIIL BE DELETED)
 10. SGI Foundations
 11. Sparse Structures
+12. KubeJS
 
 ### 1) Perfomance (9/10)
 1. Embeddium
@@ -167,7 +168,12 @@ Heard Panic - in addon
 17. fletching-datapack - Fletching Expanded написано Claude
 18. reckless trial spawners - Not Enough Trials
 19. Not Enough Trials Misc Compat - Not Enough Trials
-20. Moonlight Lib (Similar as 3, Neo, for Wood Good)
+20. Better Advanced Tooltips - KubeJS main lib
+21. Rhino - KubeJS main lib
+22. LootJS - KubeJS addon
+23. CubeJS Tweaks - KubeJS addon
+24.  KubeJS Additions- KubeJS addon
+
 ### BANNED ()
 1. SpawnC2ME Fix
 2. Immediately Fast
