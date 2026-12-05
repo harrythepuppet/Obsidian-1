@@ -16,7 +16,7 @@ Heard Panic - in addon
 #### 16 categories, 8(16/2) are Major:
 	1, 2, 3, 5, 8, 9, 15
 
-### 0) Tech (8/10+3)
+### 0) Tech (11/10+3)!!!!
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
@@ -30,7 +30,7 @@ Heard Panic - in addon
 11. Sparse Structures
 12. KubeJS
 13. Reliable Advancements, Recipes, Remover, Replacer
-14. Wastifu Returns (Biome Swapper)
+14. Biome Replacer
 
 ### 1) Perfomance (9/10)
 1. Embeddium
