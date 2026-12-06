@@ -99,7 +99,8 @@ Heard Panic - in addon
 3. Farmers Delight
 4. SoL:Classic Edition
 5. Ecliptic seasons
-6. - написано Claude [на базі ](https://modrinth.com/mod/tnts-harder-beds)
+6. tnts_harder_beds-1.21.1-neoforge-2.0.0.jar - написано Claude [на базі ](https://modrinth.com/mod/tnts-harder-beds)
+7. 
 
 ### 9) Mechanics : Building, Crafting, Mechanisms (6/10)
 1. Emi's Kiln
