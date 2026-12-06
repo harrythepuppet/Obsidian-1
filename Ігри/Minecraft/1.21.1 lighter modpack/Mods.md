@@ -110,7 +110,7 @@ Heard Panic - in addon
 5. redstonetracks-1.21.1-neoforge-1.0.0.jar - написано Claude
 6. Every Compat (Wood Good)
 7. amendments
-8. Copper Overthrow - NEEDS TESTING SO MUCH
+8. Copper Overthrow - NEEDS TESTS!!!!
 ### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
@@ -124,11 +124,11 @@ Heard Panic - in addon
 4.  Not Enough Trials
 5. Bosses of mass destruction
 
-### 12) Mechanics : Combat (3/5)
+### 12) Mechanics : Combat (4/5)
 1. Stormie's Spiders
 2. FIght Club
 3. One warden for each ancient city
-4.   Elder Guardian Enhanced - NEEDS TESTS
+4.   Elder Guardian Enhanced - NEEDS TESTS!!!!!
 
 ### 13) Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
