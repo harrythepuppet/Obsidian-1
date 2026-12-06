@@ -92,6 +92,8 @@ Heard Panic - in addon
 1. The Beyond
 2. Bigger Better End Cities
 3. Better Phantoms
+4. TRADED PLACE FOR: LUMINOUS: NETHER
+5. TRADED PLACE FOR: LUMINOUS: NETHER
 
 ### 8) Mechanics : Survival (7/10) +
 1. Map Atlasses
@@ -111,6 +113,7 @@ Heard Panic - in addon
 6. Every Compat (Wood Good)
 7. amendments
 8. Copper Overthrow - NEEDS TESTS!!!!
+9. 
 ### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
