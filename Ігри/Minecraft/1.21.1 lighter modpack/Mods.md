@@ -93,22 +93,23 @@ Heard Panic - in addon
 2. Bigger Better End Cities
 3. Better Phantoms
 
-### 8) Mechanics : Survival (6/10) +
+### 8) Mechanics : Survival (7/10) +
 1. Map Atlasses
 2. HT's tree chop
 3. Farmers Delight
 4. SoL:Classic Edition
 5. Ecliptic seasons
 6. tnts_harder_beds-1.21.1-neoforge-2.0.0.jar - написано Claude [на базі ](https://modrinth.com/mod/tnts-harder-beds)
-7. 
+7. firststeps-1.21.1-neoforge-0.1.0.jar  - написано Claude зв'язка 4х модів (Spelunk, Fdelight, Fight Club, Copper Age)
 
-### 9) Mechanics : Building, Crafting, Mechanisms (6/10)
+### 9) Mechanics : Building, Crafting, Mechanisms (7/10)
 1. Emi's Kiln
 2. Gluon(胶子) (can be replaced with offgrid but here i also have prone button)
 3. AxiomTool
 4. Sawmill
 5. redstonetracks-1.21.1-neoforge-1.0.0.jar - написано Claude
 6. Every Compat (Wood Good)
+7. amendments
 ### 10) Mechanics : Transportation (5/5) +
 1. Ice Boat Nerf
 2. Aileron
