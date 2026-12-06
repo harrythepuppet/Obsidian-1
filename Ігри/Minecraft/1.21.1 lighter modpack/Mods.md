@@ -121,11 +121,13 @@ Heard Panic - in addon
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
 4.  Not Enough Trials
+5. Bosses of mass destruction
 
 ### 12) Mechanics : Combat (3/5)
 1. Stormie's Spiders
 2. FIght Club
-3.  One warden for each ancient city
+3. One warden for each ancient city
+4. 
 
 ### 13) Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
@@ -181,6 +183,7 @@ Heard Panic - in addon
 22. LootJS - KubeJS addon
 23. CubeJS Tweaks - KubeJS addon
 24.  KubeJS Additions- KubeJS addon
+25. CERBONS API - Bosses of mass destruction
 
 ### BANNED ()
 1. SpawnC2ME Fix
