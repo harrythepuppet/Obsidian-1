@@ -116,7 +116,7 @@ Heard Panic - in addon
 3. Modern Minecarts
 4. Horseman
 5. Toffy's Hooks
-### 11) Mechanics : Progression (4/5)
+### 11) Mechanics : Progression (5/5) +
 1. Dungeons and Taverns
 2. Fragments of the final Gate
 3. YUNGs Better (Dungeons, Desert temples)
@@ -127,7 +127,7 @@ Heard Panic - in addon
 1. Stormie's Spiders
 2. FIght Club
 3. One warden for each ancient city
-4. 
+4.   Elder Guardian Enhanced - NEEDS TESTS
 
 ### 13) Mechanics : Inventory & Logistics (5/5) +
 1. Echo Gates: Ancient City Fast Travel
