@@ -16,7 +16,7 @@ Heard Panic - in addon
 #### 16 categories, 7/8(16/2) are Major:
 	1, 2, 3, 5, 8, 9, 15
 
-### 0) Tech (11/10+3)!!!!
+### 0) Tech (10/10+3)+
 1. Sinytra Connector
 2. Distant Horizons Memory Fix
 3. Continuity
@@ -151,7 +151,7 @@ Heard Panic - in addon
 ### 16) Player Customization & Multiplayer (/5)
 
 ### Free Category (3/5)
-1. Language Reload - from "QoL" Category
+1. Neo Language Reload - from "QoL" Category
 2. Biome Replacer - from "Tech" Category
 3. Custom Villager Trades - from "Tech" Category
 
