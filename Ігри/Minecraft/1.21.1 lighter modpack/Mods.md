@@ -1,17 +1,9 @@
 ## NOW TESTING:
 
 I NEED
-Custom World Border Mod
-
-Custom Compass compat mod
-enemy horsemen mod
-
-enchanted fishing line - in addon
 
 Joy of Painting Neo - in addon
 scholar illustrations - in addon
-Check for chat mods - in addon
-Minimalist Dynamic HUD - in addon
 
 Heard Panic - in addon
 
