@@ -177,7 +177,7 @@ Klsts' Rebalance - in addon
 4. Skin Layers 3D
 5. wayd-neoforge-1.21.1-0.1.5-pal переписано Claude [на базі](https://www.curseforge.com/minecraft/mc-mods/what-are-you-doing-your-body-acts-out-your-menus) What Are You Doing? Your Body Acts Out Your Menus (Player Animations)
 
-### Free Category (30/30)+
+### Free Category (31/30)+!
 1. Neo Language Reload - from "QoL" Category
 2. Biome Replacer - from "Tech" Category
 3. Custom Villager Trades - from "Tech" Category
@@ -208,6 +208,7 @@ Klsts' Rebalance - in addon
 28. charredcannon-1.21.1-neoforge-1.0.0 - Claude
 29. Nether Portal Spread
 30. lighterfixes-1.1.0.jar - Claude
+31. Wild Wheat - "Dimensions : Overworld" Category
 
 ### Libraries (51)+
 1. Forgified Fabric API
