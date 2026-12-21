@@ -19,6 +19,7 @@
 	Gusty Eye - Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)
 	
 	Wealthy Eye - Woodland Mansion
+	3% per pillagers manor treasure chest, 3% for Bastille, 3% for badlands mines, 50% for YUNGS better jungle temple treasure  - Lighter Fixes
 	
 	Sandy Eye - Desert Temple
 
