@@ -35,4 +35,4 @@ Wave bioluminescence at night.
 
 # D
 Dimensional Tears
-	Capabilities - Flint and Steel Portal Lighting
+	Capabilities - Flint and Steel Portal Lighting OFF
