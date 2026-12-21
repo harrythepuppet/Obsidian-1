@@ -1,4 +1,22 @@
-### Ребаланс крафтів згідно прогресії (25%)
+### Ребаланс крафтів & луту згідно прогресії (25%)
+  
+#### Fragments of the Final Gate
+	
+	Ruined Eye - Elder Guardian Kill
+	
+	Golden Eye - Piglin Bartering
+	
+	Ancient Eye - Trail Ruins
+	
+	Dark Eye - Ancient City
+	
+	Withered Eye - Wither Kill
+	
+	Gusty Eye - Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)
+	
+	Wealthy Eye - Woodland Mansion
+	
+	Sandy Eye - Desert Temple
 
 
 ### Планування Ачівок як інструмент навчання (25%)
