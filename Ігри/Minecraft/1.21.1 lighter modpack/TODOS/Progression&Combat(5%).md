@@ -6,8 +6,8 @@
 ### Structures (25%)
 
 
-### Consistency (25%)
-1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (2%)+
+### Consistency (25%)(5%)
+1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (3%)+
 2) Біомні моби, заміняють своїх класичні аналоги, як в ванілі
 
 | Mob      | Biome                   | Mob+        | Source of Mob                                      | Source of Rule                                   |
@@ -25,6 +25,39 @@
 | Spider   | Caves(Deepslate)        | Cave Spider | Vanilla                                            | Lighter Fixes                                    |
 | Creeper  | Caves(Deepslate)        | Peeper      | Caverns & Chasms                                   | Lighter Fixes(In Ports & Additions)(Maybe)       |
 | Blaze    |                         |             | Earth & Water                                      | (In Ports & Additions)(Maybe)                    |
-| Blze     |                         |             | Розберись з блей                                   |                                                  |
+| Blze     |                         |             | Розберись з блейзами                               |                                                  |
+| Witch    | Deserts                 | Evoker      | Vanilla                                            | Lighter Fixes                                    |
 
+3) Пілладжери розподілені по своїм вірогідним місцям спавна, евокер заміняє відьом в пустелі (2%)+
+		   Add emerald shards drop 0-3 to every pillager type, vanilla and it takes a pillage
+	
+	Every structure from every mod and vanilla that spawn pillagers stop spawning them after 16-32-64 mobs, spawned there were killed by any means. The rarer the structure the bigger number is required
+	
+	Pillagers Exchanger:  
+	While world tries to spawn pillagers (world, not spawners), exchange them in this proportions in this structures and situations:
+	
+	patrols:  
+	Pillagers: 25% -> Archers (Takes a pillage)  
+	Vindicators: 50% -> Bandits(Ancestral), 10% -> Skirmishers(Takes a pillage)
+	
+	Illager Camp (nova structures):  
+	Pillagers: 25% -> Archers (Takes a pillage)  
+	Vindicators: 50% -> Bandits(Ancestral), 10% -> Skirmishers(Takes a pillage)
+	
+	Pillager Outpost (vanilla)  
+	Pillagers: 40% -> Archers (Takes a pillage) (5% chance of being captains for both of them)  
+	Vindicators: 40% -> Skirmishers(Takes a pillage), 10% - Legioners (5% chance of being captains for all of them)
+	
+	Badlands Miner Outpost (nova)  
+	Pillagers: 50% -> Archers (Takes a pillage), 10%-> Evokers (5% chance of being captains for Pillagers and Archers)  
+	Vindicators: 50% -> Bandits(Ancestral), 10% -> Skirmishers(Takes a pillage) (5% chance of being captains for all of them)
+	
+	Illager Hideout (nova)  
+	Illager Manor (nova)  
+	Pillagers: 40% -> Archers (Takes a pillage) (5% chance of being captains for both of them) (5%-> Witches) (5% -> Evokers)  
+	Vindicators: 30% -> Skirmishers(Takes a pillage), 30% - Legioners (5% chance of being captains for all of them)
+	
+	Archers, Legioners, bandits and Skirmishers can be captains
+	
+	Hero of the village vanishes after making one traid
 
