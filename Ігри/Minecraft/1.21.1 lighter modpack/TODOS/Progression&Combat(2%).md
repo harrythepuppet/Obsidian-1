@@ -7,15 +7,17 @@
 1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (2%)+
 2) Біомні моби, заміняють своїх класичні аналоги, як в ванілі
 
-| Mob      | Biome                   | Mob+    | Source of Mob     | Source of Rule                                   |
-| -------- | ----------------------- | ------- | ----------------- | ------------------------------------------------ |
-| Zombie   | Deserts                 | Husk    | Vanilla           | Vanilla                                          |
-| Skeleton | Colds                   | Stray   | Vanilla           | Vanilla                                          |
-| Skeleton | Swamps                  | Bogged  | Vanilla           | Vanilla Backports(In Ports & Additions)(Planned) |
-| Zombie   | Oceans, Rivers, Beaches | Drowned | Vanilla           | Vanilla + Lighter Fixes (Beaches)                |
-| Zombie   | Colds                   | Gelid   | Variants&Ventures | V&V+Lighter Fixes                                |
-| Skeleton | Oceans, Beaches         | Murk    | Variants&Ventures | V&V+Lighter Fixes                                |
-| Zombie   | Jungles                 | Thicket | Variants&Ventures | V&V+Lighter Fixes                                |
-|          |                         |         |                   |                                                  |
+| Mob      | Biome                   | Mob+        | Source of Mob     | Source of Rule                                   |
+| -------- | ----------------------- | ----------- | ----------------- | ------------------------------------------------ |
+| Zombie   | Deserts                 | Husk        | Vanilla           | Vanilla                                          |
+| Skeleton | Colds                   | Stray       | Vanilla           | Vanilla                                          |
+| Skeleton | Swamps                  | Bogged      | Vanilla           | Vanilla Backports(In Ports & Additions)(Planned) |
+| Zombie   | Oceans, Rivers, Beaches | Drowned     | Vanilla           | Vanilla + Lighter Fixes (Beaches)                |
+| Zombie   | Colds                   | Gelid       | Variants&Ventures | V&V+Lighter Fixes                                |
+| Skeleton | Oceans, Beaches         | Murk        | Variants&Ventures | V&V+Lighter Fixes                                |
+| Zombie   | Jungles                 | Thicket     | Variants&Ventures | V&V+Lighter Fixes                                |
+| Skeleton | Jungles                 | Verdant     | Variants&Ventures | V&V+Lighter Fixes                                |
+| Spider   | Oceans, Beaches         | Spider Crab | Spawn             | Lighter Fixes                                    |
+| Spider   | Deserts                 |             |                   |                                                  |
 
 
