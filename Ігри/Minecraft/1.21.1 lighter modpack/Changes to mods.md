@@ -32,3 +32,7 @@ waves
 	radius = 32
 Wave bioluminescence at night.
 	bioluminescence = false
+
+# D
+Dimensional Tears
+	Capabilities - Flint and Steel Portal Lighting
