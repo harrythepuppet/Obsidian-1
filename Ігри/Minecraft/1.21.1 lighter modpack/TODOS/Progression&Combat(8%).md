@@ -1,6 +1,6 @@
 ### Ребаланс крафтів & луту згідно прогресії (25%)
   
-#### Fragments of the Final Gate
+#### 1) Fragments of the Final Gate (10%)
 	
 	Ruined Eye - Elder Guardian Kill +(nothing changed)
 		Elder Guardian не пише в чат - Лайтер Фіксес
@@ -20,6 +20,9 @@
 	
 	Sandy Eye - Desert Temple
 
+#### 2) Bosses of Mass Destruction (5%)
+	- Void Lilly spawn as flower in underground worlds cave jungle biome +
+	- 
 
 ### Планування Ачівок як інструмент навчання (25%)
 
