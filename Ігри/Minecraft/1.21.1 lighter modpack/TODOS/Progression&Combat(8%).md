@@ -5,7 +5,8 @@
 	Ruined Eye - Elder Guardian Kill +(nothing changed)
 		Elder Guardian не пише в чат - Лайтер Фіксес
 	
-	Golden Eye - Piglin Bartering 
+	Golden Eye - Piglin Bartering(default)
+		+Rare loot from Bastions Piglins - Лайтер Фіксес
 	
 	Ancient Eye - Trail Ruins
 	
