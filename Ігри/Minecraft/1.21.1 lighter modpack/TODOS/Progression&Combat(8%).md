@@ -1,6 +1,6 @@
-### Ребаланс крафтів & луту згідно прогресії (25%)
+### Ребаланс крафтів & луту згідно прогресії (35%)
   
-#### 1) Fragments of the Final Gate (10%)
+#### 1) Fragments of the Final Gate (10%) +-
 	
 	Ruined Eye - Elder Guardian Kill +(nothing changed)
 		Elder Guardian не пише в чат - Лайтер Фіксес
@@ -16,7 +16,8 @@
 	Withered Eye - ~~Wither Kill~~ 
 		+Brew From nether star - Lighter Fixes
 	
-	Gusty Eye - Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)
+	Gusty Eye - ~~Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)~~
+	Cook bosses_of_mass_destruction:blazing_eye in nether delights soul cooking for 2 minutes, or 20% nether keep treasure
 	
 	Wealthy Eye - Woodland Mansion
 	3% per pillagers manor treasure chest, 3% for Bastille, 3% for badlands mines, 50% for YUNGS better jungle temple treasure  - Lighter Fixes
