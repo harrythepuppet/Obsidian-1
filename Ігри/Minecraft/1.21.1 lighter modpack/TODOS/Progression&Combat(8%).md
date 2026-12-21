@@ -6,8 +6,8 @@
 ### Structures (25%)
 
 
-### Consistency (25%)(5%)
-1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (3%)+
+### Consistency (25%)(8%)
+1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (4%)+
 2) Біомні моби, заміняють своїх класичні аналоги, як в ванілі
 
 | Mob      | Biome                   | Mob+        | Source of Mob                                      | Source of Rule                                   |
@@ -25,11 +25,11 @@
 | Spider   | Caves(Deepslate)        | Cave Spider | Vanilla                                            | Lighter Fixes                                    |
 | Creeper  | Caves(Deepslate)        | Peeper      | Caverns & Chasms                                   | Lighter Fixes(In Ports & Additions)(Maybe)       |
 | Blaze    |                         |             | Earth & Water                                      | (In Ports & Additions)(Maybe)                    |
-| Blze     |                         |             | Розберись з блейзами                               |                                                  |
+| Blze     |                         |             | Розберись з блейзами                               | DO IT                                            |
 | Witch    | Deserts                 | Evoker      | Vanilla                                            | Lighter Fixes                                    |
-| Witch    | Colds                   | Chillager   |                                                    |                                                  |
+| Witch    | Colds                   | Chillager   |                                                    | (In Ports & Additions)(Planned)                  |
 
-3) Пілладжери розподілені по своїм вірогідним місцям спавна, евокер заміняє відьом в пустелі (2%)+
+3) Пілладжери розподілені по своїм вірогідним місцям спавна, евокер заміняє відьом в пустелі (4%)+
 		   Add emerald shards drop 0-3 to every pillager type, vanilla and it takes a pillage
 	
 	Every structure from every mod and vanilla that spawn pillagers stop spawning them after 16-32-64 mobs, spawned there were killed by any means. The rarer the structure the bigger number is required
