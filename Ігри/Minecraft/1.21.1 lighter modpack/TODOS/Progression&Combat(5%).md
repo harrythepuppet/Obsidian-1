@@ -27,6 +27,7 @@
 | Blaze    |                         |             | Earth & Water                                      | (In Ports & Additions)(Maybe)                    |
 | Blze     |                         |             | Розберись з блейзами                               |                                                  |
 | Witch    | Deserts                 | Evoker      | Vanilla                                            | Lighter Fixes                                    |
+| Witch    | Colds                   | Chillager   |                                                    |                                                  |
 
 3) Пілладжери розподілені по своїм вірогідним місцям спавна, евокер заміняє відьом в пустелі (2%)+
 		   Add emerald shards drop 0-3 to every pillager type, vanilla and it takes a pillage
