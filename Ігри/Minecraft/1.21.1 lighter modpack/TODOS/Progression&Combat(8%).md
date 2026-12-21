@@ -11,8 +11,9 @@
 	Ancient Eye - Trail Ruins
 	
 	Dark Eye - ~~Ancient City~~
-	
+		+Brew From sculk Heart, or found in cities - Lighter Fixes
 	Withered Eye - ~~Wither Kill~~ 
+		+Brew From nether star - Lighter Fixes
 	
 	Gusty Eye - Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)
 	
