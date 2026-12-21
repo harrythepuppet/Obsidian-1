@@ -2,9 +2,10 @@
   
 #### Fragments of the Final Gate
 	
-	Ruined Eye - Elder Guardian Kill
+	Ruined Eye - Elder Guardian Kill +(nothing changed)
+		Elder Guardian не пише в чат - Лайтер Фіксес
 	
-	Golden Eye - Piglin Bartering
+	Golden Eye - Piglin Bartering 
 	
 	Ancient Eye - Trail Ruins
 	
