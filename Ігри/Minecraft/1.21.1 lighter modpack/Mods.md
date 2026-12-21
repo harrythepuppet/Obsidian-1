@@ -261,7 +261,8 @@ Klsts' Rebalance - in addon
 48. coordinatedspelunkery-1.21.1-neoforge-1.0.0 - Claude компат між Coordinated Compass, Spelunkery і годинником ванілла
 49. turbofps_outline_fix-1.0.0-1.21.1 - Claude fix for turboFPS
 50. screenreturn-1.21.1-neoforge-1.0.0
-51. Mace but 3D - 
+51. Mace but 3D - Sinytra
+52.  - Claude зробив порт [на базі](https://www.curseforge.com/minecraft/mc-mods/bosses-delight/files/9568970)
 ### BANNED ()
 1. SpawnC2ME Fix
 2. Immediately Fast
