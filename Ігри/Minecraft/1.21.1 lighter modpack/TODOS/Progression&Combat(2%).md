@@ -20,5 +20,6 @@
 | Spider   | Oceans, Beaches         | Spider Crab | Spawn                                              | Lighter Fixes                                    |
 | Spider   | Deserts                 | Scorpion    | Custom, Lighter Fixes(Add content from Naturalist) | Lighter Fixes(In Ports & Additions)(Planned)     |
 | Spider   | Caves(Deepslate)        | Cave Spider | Vanilla                                            | Lighter Fixes                                    |
+| Creeper  | Caves(Deepslate)        | Peeper      | Caverns & Chasms                                   | Lighter Fixes(In Ports & Additions)(Maybe)       |
 
 
