@@ -1,9 +1,12 @@
-### Ребаланс крафтів згідно прогресії
+### Ребаланс крафтів згідно прогресії (25%)
 
 
 ### Планування Ачівок як інструмент навчання (25%)
 
-### Consistency
+### Structures (25%)
+
+
+### Consistency (25%)
 1) Всі енчанти і баланс айтемів зведені до спільного знаменника, за допомогою модів можна пов'язувати наступні DLC (2%)+
 2) Біомні моби, заміняють своїх класичні аналоги, як в ванілі
 
@@ -22,5 +25,6 @@
 | Spider   | Caves(Deepslate)        | Cave Spider | Vanilla                                            | Lighter Fixes                                    |
 | Creeper  | Caves(Deepslate)        | Peeper      | Caverns & Chasms                                   | Lighter Fixes(In Ports & Additions)(Maybe)       |
 | Blaze    |                         |             | Earth & Water                                      | (In Ports & Additions)(Maybe)                    |
+| Blze     |                         |             | Розберись з блей                                   |                                                  |
 
 
