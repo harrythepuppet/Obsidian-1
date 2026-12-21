@@ -10,9 +10,9 @@
 	
 	Ancient Eye - Trail Ruins
 	
-	Dark Eye - Ancient City
+	Dark Eye - ~~Ancient City~~
 	
-	Withered Eye - Wither Kill
+	Withered Eye - ~~Wither Kill~~ 
 	
 	Gusty Eye - Trial Chamber Ominous Vault (Jungle Temple on 1.20.1)
 	
