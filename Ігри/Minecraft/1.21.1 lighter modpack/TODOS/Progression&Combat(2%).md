@@ -12,5 +12,6 @@
 | Zombie   | Deserts | Husk   | Vanilla       | Vanilla                                          |
 | Skeleton | Colds   | Stray  | Vanilla       | Vanilla                                          |
 | Skeleton | Swamps  | Bogged | Vanilla       | Vanilla Backports(In Ports & Additions)(Planned) |
+|          |         |        |               |                                                  |
 
 
