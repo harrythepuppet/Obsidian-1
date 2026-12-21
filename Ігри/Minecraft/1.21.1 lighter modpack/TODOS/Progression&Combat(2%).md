@@ -15,6 +15,7 @@
 | Zombie   | Oceans, Rivers, Beaches | Drowned | Vanilla           | Vanilla + Lighter Fixes (Beaches)                |
 | Zombie   | Colds                   | Gelid   | Variants&Ventures | V&V+Lighter Fixes                                |
 | Skeleton | Oceans, Beaches         | Murk    | Variants&Ventures | V&V+Lighter Fixes                                |
+| Zombie   | Jungles                 | Thicket | Variants&Ventures | V&V+Lighter Fixes                                |
 |          |                         |         |                   |                                                  |
 
 
