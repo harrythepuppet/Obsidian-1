@@ -9,7 +9,7 @@
 		+Rare loot from Bastions Piglins - Лайтер Фіксес
 	
 	Ancient Eye - ~~Trail Ruins~~
-		+25% Jungle Temple + 0.1% Archeology
+		+20% Lone Citadel + 0.1% Archeology of Suspicious Ice
 	
 	Dark Eye - ~~Ancient City~~
 		+Brew From sculk Heart, or found in cities - Lighter Fixes
