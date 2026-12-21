@@ -8,7 +8,8 @@
 	Golden Eye - Piglin Bartering(default)
 		+Rare loot from Bastions Piglins - Лайтер Фіксес
 	
-	Ancient Eye - Trail Ruins
+	Ancient Eye - ~~Trail Ruins~~
+		+25% Jungle Temple + 0.1% Archeology
 	
 	Dark Eye - ~~Ancient City~~
 		+Brew From sculk Heart, or found in cities - Lighter Fixes
