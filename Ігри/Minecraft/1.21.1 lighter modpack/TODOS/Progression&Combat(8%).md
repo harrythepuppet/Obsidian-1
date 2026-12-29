@@ -20,7 +20,7 @@
 	Cook bosses_of_mass_destruction:blazing_eye in nether delights soul cooking for 2 minutes, or 20% nether keep treasure
 	
 	Wealthy Eye - Woodland Mansion
-	3% per pillagers manor treasure chest, 3% for Bastille, 3% for badlands mines, 50% for YUNGS better jungle temple treasure  - Lighter Fixes
+	3% per pillagers manor treasure chest, 3% for Bastille, 3% for badlands mines, 50% for YUNGS better jungle temple treasure, 10% Toxic Lair  - Lighter Fixes
 	
 	Sandy Eye - Desert Temple 50% YUNGS Better desert temple final chest, 15% Desert Pyramid Treasure, 0.1% of loot from suspicious sand and red sand archelogy
 	
