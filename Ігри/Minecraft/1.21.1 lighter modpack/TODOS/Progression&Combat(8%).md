@@ -90,3 +90,4 @@
 	
 	Hero of the village vanishes after making one traid
 
+3) Більше кастомних стріл
