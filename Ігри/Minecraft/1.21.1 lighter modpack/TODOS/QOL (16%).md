@@ -4,3 +4,4 @@
 1) Item frame - 2%
 2) Navigation - 2%
 3) Bookshelves - 2%
+4) Окреме меню для поушнів - 10%
