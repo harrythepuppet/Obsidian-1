@@ -75,7 +75,7 @@ Klsts' Rebalance - in addon
 9. Rextinators better crosshair - Claude зробив порт
 10. Fancy Menu
 
-### 5) Dimensions : Overworld (9/10)+
+### 5) Dimensions : Overworld (10/10)+
 1. Larion World Generation
 2. Nature's Spirit
 3. Naturalist
@@ -85,6 +85,7 @@ Klsts' Rebalance - in addon
 7. Underground Worlds
 8. Variants & Ventures
 9. It takes a pillage Continuation
+10. Wild Wheat - "Dimensions : Overworld" Category
 
 ### 6) Dimensions : Nether (5/5) +
 1. Nightosphere
@@ -176,7 +177,7 @@ Klsts' Rebalance - in addon
 4. Skin Layers 3D
 5. wayd-neoforge-1.21.1-0.1.5-pal переписано Claude [на базі](https://www.curseforge.com/minecraft/mc-mods/what-are-you-doing-your-body-acts-out-your-menus) What Are You Doing? Your Body Acts Out Your Menus (Player Animations)
 
-### Free Category (31/30)+!
+### Free Category (30/30)+
 1. Neo Language Reload - from "QoL" Category
 2. Biome Replacer - from "Tech" Category
 3. Custom Villager Trades - from "Tech" Category
@@ -206,8 +207,12 @@ Klsts' Rebalance - in addon
 27. Simple Netherite Horse armor
 28. charredcannon-1.21.1-neoforge-1.0.0 - Claude
 29. Nether Portal Spread
-30. lighterfixes-1.1.0.jar - Claude
-31. Wild Wheat - "Dimensions : Overworld" Category
+30. lighterfixes-1.2.0.jar - Claude
+31. lighterbrewing - адон для Alchimiae Magicae, клод
+32. lighternative - C++ оптимізація, клод
+33. lighterhorizons - адон для distant horizons, клод
+34. Spelunker
+35. 
 
 ### Libraries (51)+
 1. Forgified Fabric API
