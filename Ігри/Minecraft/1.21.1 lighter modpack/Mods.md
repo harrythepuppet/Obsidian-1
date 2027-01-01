@@ -75,7 +75,7 @@ Klsts' Rebalance - in addon
 9. Rextinators better crosshair - Claude зробив порт
 10. Fancy Menu
 
-### 5) Dimensions : Overworld (10/10)+
+### 5) Dimensions : Overworld (9/10)+
 1. Larion World Generation
 2. Nature's Spirit
 3. Naturalist
@@ -85,7 +85,6 @@ Klsts' Rebalance - in addon
 7. Underground Worlds
 8. Variants & Ventures
 9. It takes a pillage Continuation
-10. sulfur caves backport
 
 ### 6) Dimensions : Nether (5/5) +
 1. Nightosphere
